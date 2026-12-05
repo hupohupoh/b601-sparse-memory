@@ -1,0 +1,193 @@
+arm,src,t,history,reader,events,timestamps,expected,predicted,missing,extra,fn,fp,wrong,exact
+main,20261126T110406_cfcbacb2a339,374,full_release,event_union,1,237,1,1,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,374,full_release,frozen_progress,1,237,1,0 1 3 4 6 7,,0 3 4 6 7,0,5,5,0
+main,20261126T110406_cfcbacb2a339,374,surviving_release,event_union,1,237,1,1,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,374,surviving_release,frozen_progress,1,237,1,0 1 3 4 6 7,,0 3 4 6 7,0,5,5,0
+main,20261126T110406_cfcbacb2a339,374,all_surviving,event_union,2,108 237,1,1 8,,8,0,1,1,0
+main,20261126T110406_cfcbacb2a339,374,all_surviving,frozen_progress,2,108 237,1,0 1 3 4 5 6 7 8,,0 3 4 5 6 7 8,0,7,7,0
+main,20261126T110406_cfcbacb2a339,502,full_release,event_union,2,237 377,1 2,1 2,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,502,full_release,frozen_progress,2,237 377,1 2,2 5,1,5,1,1,2,0
+main,20261126T110406_cfcbacb2a339,502,surviving_release,event_union,2,237 377,1 2,1 2,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,502,surviving_release,frozen_progress,2,237 377,1 2,2 5,1,5,1,1,2,0
+main,20261126T110406_cfcbacb2a339,502,all_surviving,event_union,4,108 237 377 465,1 2,1 2 8,,8,0,1,1,0
+main,20261126T110406_cfcbacb2a339,502,all_surviving,frozen_progress,4,108 237 377 465,1 2,5,1 2,5,2,1,3,0
+main,20261126T110406_cfcbacb2a339,648,full_release,event_union,3,237 377 504,0 1 2,0 1 2,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,648,full_release,frozen_progress,3,237 377 504,0 1 2,2 5,0 1,5,2,1,3,0
+main,20261126T110406_cfcbacb2a339,648,surviving_release,event_union,3,237 377 504,0 1 2,0 1 2,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,648,surviving_release,frozen_progress,3,237 377 504,0 1 2,2 5,0 1,5,2,1,3,0
+main,20261126T110406_cfcbacb2a339,648,all_surviving,event_union,6,108 237 377 465 504 617,0 1 2,0 1 2 5 8,,5 8,0,2,2,0
+main,20261126T110406_cfcbacb2a339,648,all_surviving,frozen_progress,6,108 237 377 465 504 617,0 1 2,5 6,0 1 2,5 6,3,2,5,0
+main,20261126T110406_cfcbacb2a339,804,full_release,event_union,4,237 377 504 650,0 1 2 4,0 1 2 4,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,804,full_release,frozen_progress,4,237 377 504 650,0 1 2 4,0 1 3 4,2,3,1,1,2,0
+main,20261126T110406_cfcbacb2a339,804,surviving_release,event_union,4,237 377 504 650,0 1 2 4,0 1 2 4,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,804,surviving_release,frozen_progress,4,237 377 504 650,0 1 2 4,0 1 3 4,2,3,1,1,2,0
+main,20261126T110406_cfcbacb2a339,804,all_surviving,event_union,8,108 237 377 465 504 617 650 787,0 1 2 4,0 1 2 4 5 8,,5 8,0,2,2,0
+main,20261126T110406_cfcbacb2a339,804,all_surviving,frozen_progress,8,108 237 377 465 504 617 650 787,0 1 2 4,0 3 4 5 6 7,1 2,3 5 6 7,2,4,6,0
+main,20261126T110406_cfcbacb2a339,955,full_release,event_union,5,237 377 504 650 806,0 1 2 4 5,0 1 2 4,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,955,full_release,frozen_progress,5,237 377 504 650 806,0 1 2 4 5,2 5,0 1 4,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,955,surviving_release,event_union,5,237 377 504 650 806,0 1 2 4 5,0 1 2 4,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,955,surviving_release,frozen_progress,5,237 377 504 650 806,0 1 2 4 5,2 5,0 1 4,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,955,all_surviving,event_union,11,108 237 377 465 504 617 650 787 806 859 919,0 1 2 4 5,0 1 2 4 5 8,,8,0,1,1,0
+main,20261126T110406_cfcbacb2a339,955,all_surviving,frozen_progress,11,108 237 377 465 504 617 650 787 806 859 919,0 1 2 4 5,2 5,0 1 4,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,1096,full_release,event_union,6,237 377 504 650 806 957,0 1 2 3 4 5,0 1 2 3 4,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1096,full_release,frozen_progress,6,237 377 504 650 806 957,0 1 2 3 4 5,0 2 3 4,1 5,,2,0,2,0
+main,20261126T110406_cfcbacb2a339,1096,surviving_release,event_union,6,237 377 504 650 806 957,0 1 2 3 4 5,0 1 2 3 4,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1096,surviving_release,frozen_progress,6,237 377 504 650 806 957,0 1 2 3 4 5,0 2 3 4,1 5,,2,0,2,0
+main,20261126T110406_cfcbacb2a339,1096,all_surviving,event_union,14,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058,0 1 2 3 4 5,0 1 2 3 4 5 8,,8,0,1,1,0
+main,20261126T110406_cfcbacb2a339,1096,all_surviving,frozen_progress,14,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058,0 1 2 3 4 5,3 4 5,0 1 2,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,1224,full_release,event_union,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 1 2 3 4 7,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1224,full_release,frozen_progress,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 3 4 5,1 2 7,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,1224,surviving_release,event_union,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 1 2 3 4 7,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1224,surviving_release,frozen_progress,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 3 4 5,1 2 7,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,1224,all_surviving,event_union,15,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099,0 1 2 3 4 5 7,0 1 2 3 4 5 7 8,,8,0,1,1,0
+main,20261126T110406_cfcbacb2a339,1224,all_surviving,frozen_progress,15,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099,0 1 2 3 4 5 7,0 3 4 5,1 2 7,,3,0,3,0
+main,20261126T110406_cfcbacb2a339,1352,full_release,event_union,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 1 2 3 4 7 8,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1352,full_release,frozen_progress,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,3 4 5 8,0 1 2 7,,4,0,4,0
+main,20261126T110406_cfcbacb2a339,1352,surviving_release,event_union,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 1 2 3 4 7 8,5,,1,0,1,0
+main,20261126T110406_cfcbacb2a339,1352,surviving_release,frozen_progress,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,3 4 5 8,0 1 2 7,,4,0,4,0
+main,20261126T110406_cfcbacb2a339,1352,all_surviving,event_union,16,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099 1226,0 1 2 3 4 5 7 8,0 1 2 3 4 5 7 8,,,0,0,0,1
+main,20261126T110406_cfcbacb2a339,1352,all_surviving,frozen_progress,16,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099 1226,0 1 2 3 4 5 7 8,3 4 5 8,0 1 2 7,,4,0,4,0
+main,20261126T110742_aa877918a2c1,303,full_release,event_union,1,171,2,2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,303,full_release,frozen_progress,1,171,2,0 1 2 4 5,,0 1 4 5,0,4,4,0
+main,20261126T110742_aa877918a2c1,303,surviving_release,event_union,1,171,2,2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,303,surviving_release,frozen_progress,1,171,2,0 1 2 4 5,,0 1 4 5,0,4,4,0
+main,20261126T110742_aa877918a2c1,303,all_surviving,event_union,4,72 171 224 284,2,1 2 8,,1 8,0,2,2,0
+main,20261126T110742_aa877918a2c1,303,all_surviving,frozen_progress,4,72 171 224 284,2,1 2 4 5,,1 4 5,0,3,3,0
+main,20261126T110742_aa877918a2c1,529,full_release,event_union,2,171 305,0 2,0 2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,529,full_release,frozen_progress,2,171 305,0 2,0 1 2 3 4,,1 3 4,0,3,3,0
+main,20261126T110742_aa877918a2c1,529,surviving_release,event_union,2,171 305,0 2,0 2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,529,surviving_release,frozen_progress,2,171 305,0 2,0 1 2 3 4,,1 3 4,0,3,3,0
+main,20261126T110742_aa877918a2c1,529,all_surviving,event_union,6,72 171 224 284 305 433,0 2,0 1 2 8,,1 8,0,2,2,0
+main,20261126T110742_aa877918a2c1,529,all_surviving,frozen_progress,6,72 171 224 284 305 433,0 2,0 2 3 4 5,,3 4 5,0,3,3,0
+main,20261126T110742_aa877918a2c1,669,full_release,event_union,3,171 305 531,0 1 2,0 1 2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,669,full_release,frozen_progress,3,171 305 531,0 1 2,0 1 2 3 4 5,,3 4 5,0,3,3,0
+main,20261126T110742_aa877918a2c1,669,surviving_release,event_union,3,171 305 531,0 1 2,0 1 2,,,0,0,0,1
+main,20261126T110742_aa877918a2c1,669,surviving_release,frozen_progress,3,171 305 531,0 1 2,0 1 2 3 4 5,,3 4 5,0,3,3,0
+main,20261126T110742_aa877918a2c1,669,all_surviving,event_union,8,72 171 224 284 305 433 531 644,0 1 2,0 1 2 8,,8,0,1,1,0
+main,20261126T110742_aa877918a2c1,669,all_surviving,frozen_progress,8,72 171 224 284 305 433 531 644,0 1 2,0 1 3 4 5 6 7,2,3 4 5 6 7,1,5,6,0
+main,20261126T110742_aa877918a2c1,796,full_release,event_union,4,171 305 531 671,0 1 2 5,0 1 2,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,796,full_release,frozen_progress,4,171 305 531 671,0 1 2 5,2 5,0 1,,2,0,2,0
+main,20261126T110742_aa877918a2c1,796,surviving_release,event_union,4,171 305 531 671,0 1 2 5,0 1 2,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,796,surviving_release,frozen_progress,4,171 305 531 671,0 1 2 5,2 5,0 1,,2,0,2,0
+main,20261126T110742_aa877918a2c1,796,all_surviving,event_union,10,72 171 224 284 305 433 531 644 671 772,0 1 2 5,0 1 2 7 8,5,7 8,1,2,3,0
+main,20261126T110742_aa877918a2c1,796,all_surviving,frozen_progress,10,72 171 224 284 305 433 531 644 671 772,0 1 2 5,2 5,0 1,,2,0,2,0
+main,20261126T110742_aa877918a2c1,930,full_release,event_union,5,171 305 531 671 799,0 1 2 3 5,0 1 2 3,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,930,full_release,frozen_progress,5,171 305 531 671 799,0 1 2 3 5,0 2 3,1 5,,2,0,2,0
+main,20261126T110742_aa877918a2c1,930,surviving_release,event_union,5,171 305 531 671 799,0 1 2 3 5,0 1 2 3,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,930,surviving_release,frozen_progress,5,171 305 531 671 799,0 1 2 3 5,0 2 3,1 5,,2,0,2,0
+main,20261126T110742_aa877918a2c1,930,all_surviving,event_union,12,72 171 224 284 305 433 531 644 671 772 799 899,0 1 2 3 5,0 1 2 3 7 8,5,7 8,1,2,3,0
+main,20261126T110742_aa877918a2c1,930,all_surviving,frozen_progress,12,72 171 224 284 305 433 531 644 671 772 799 899,0 1 2 3 5,3 4 5,0 1 2,4,3,1,4,0
+main,20261126T110742_aa877918a2c1,1048,full_release,event_union,6,171 305 531 671 799 932,0 1 2 3 4 5,0 1 2 3 4,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1048,full_release,frozen_progress,6,171 305 531 671 799 932,0 1 2 3 4 5,0 2 3 4 5,1,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1048,surviving_release,event_union,6,171 305 531 671 799 932,0 1 2 3 4 5,0 1 2 3 4,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1048,surviving_release,frozen_progress,6,171 305 531 671 799 932,0 1 2 3 4 5,0 2 3 4 5,1,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1048,all_surviving,event_union,13,72 171 224 284 305 433 531 644 671 772 799 899 932,0 1 2 3 4 5,0 1 2 3 4 7 8,5,7 8,1,2,3,0
+main,20261126T110742_aa877918a2c1,1048,all_surviving,frozen_progress,13,72 171 224 284 305 433 531 644 671 772 799 899 932,0 1 2 3 4 5,0 3 4 5,1 2,,2,0,2,0
+main,20261126T110742_aa877918a2c1,1256,full_release,event_union,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,0 1 2 3 4 8,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1256,full_release,frozen_progress,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,3 4 5,0 1 2 8,,4,0,4,0
+main,20261126T110742_aa877918a2c1,1256,surviving_release,event_union,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,0 1 2 3 4 8,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1256,surviving_release,frozen_progress,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,3 4 5,0 1 2 8,,4,0,4,0
+main,20261126T110742_aa877918a2c1,1256,all_surviving,event_union,15,72 171 224 284 305 433 531 644 671 772 799 899 932 1051 1235,0 1 2 3 4 5 8,0 1 2 3 4 7 8,5,7,1,1,2,0
+main,20261126T110742_aa877918a2c1,1256,all_surviving,frozen_progress,15,72 171 224 284 305 433 531 644 671 772 799 899 932 1051 1235,0 1 2 3 4 5 8,3 4 5 6 7 8,0 1 2,6 7,3,2,5,0
+main,20261126T110742_aa877918a2c1,1370,full_release,event_union,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 1 2 3 4 6 8,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1370,full_release,frozen_progress,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 3 4 5 6,1 2 8,,3,0,3,0
+main,20261126T110742_aa877918a2c1,1370,surviving_release,event_union,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 1 2 3 4 6 8,5,,1,0,1,0
+main,20261126T110742_aa877918a2c1,1370,surviving_release,frozen_progress,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 3 4 5 6,1 2 8,,3,0,3,0
+main,20261126T110742_aa877918a2c1,1370,all_surviving,event_union,16,171 224 284 305 433 531 644 671 772 799 899 932 1051 1235 1258 1359,0 1 2 3 4 5 6 8,0 1 2 3 4 6 7 8,5,7,1,1,2,0
+main,20261126T110742_aa877918a2c1,1370,all_surviving,frozen_progress,16,171 224 284 305 433 531 644 671 772 799 899 932 1051 1235 1258 1359,0 1 2 3 4 5 6 8,0 3 4 5 6,1 2 8,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,374,full_release,event_union,1,237,1,7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,374,full_release,frozen_progress,1,237,1,0 1 3 4 5 6 7,,0 3 4 5 6 7,0,6,6,0
+native_main,20261126T110406_cfcbacb2a339,374,surviving_release,event_union,1,237,1,7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,374,surviving_release,frozen_progress,1,237,1,0 1 3 4 5 6 7,,0 3 4 5 6 7,0,6,6,0
+native_main,20261126T110406_cfcbacb2a339,374,all_surviving,event_union,2,108 237,1,6 7,1,6 7,1,2,3,0
+native_main,20261126T110406_cfcbacb2a339,374,all_surviving,frozen_progress,2,108 237,1,1 3 4 5 6 7 8,,3 4 5 6 7 8,0,6,6,0
+native_main,20261126T110406_cfcbacb2a339,502,full_release,event_union,2,237 377,1 2,2 7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,502,full_release,frozen_progress,2,237 377,1 2,0 2 4 5 6,1,0 4 5 6,1,4,5,0
+native_main,20261126T110406_cfcbacb2a339,502,surviving_release,event_union,2,237 377,1 2,2 7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,502,surviving_release,frozen_progress,2,237 377,1 2,0 2 4 5 6,1,0 4 5 6,1,4,5,0
+native_main,20261126T110406_cfcbacb2a339,502,all_surviving,event_union,4,108 237 377 465,1 2,2 6 7,1,6 7,1,2,3,0
+native_main,20261126T110406_cfcbacb2a339,502,all_surviving,frozen_progress,4,108 237 377 465,1 2,2 4 5,1,4 5,1,2,3,0
+native_main,20261126T110406_cfcbacb2a339,648,full_release,event_union,3,237 377 504,0 1 2,0 2 7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,648,full_release,frozen_progress,3,237 377 504,0 1 2,0 1,2,,1,0,1,0
+native_main,20261126T110406_cfcbacb2a339,648,surviving_release,event_union,3,237 377 504,0 1 2,0 2 7,1,7,1,1,2,0
+native_main,20261126T110406_cfcbacb2a339,648,surviving_release,frozen_progress,3,237 377 504,0 1 2,0 1,2,,1,0,1,0
+native_main,20261126T110406_cfcbacb2a339,648,all_surviving,event_union,6,108 237 377 465 504 617,0 1 2,0 2 4 6 7,1,4 6 7,1,3,4,0
+native_main,20261126T110406_cfcbacb2a339,648,all_surviving,frozen_progress,6,108 237 377 465 504 617,0 1 2,0,1 2,,2,0,2,0
+native_main,20261126T110406_cfcbacb2a339,804,full_release,event_union,4,237 377 504 650,0 1 2 4,0 2 3 7,1 4,3 7,2,2,4,0
+native_main,20261126T110406_cfcbacb2a339,804,full_release,frozen_progress,4,237 377 504 650,0 1 2 4,0 1 3 4 5 6,2,3 5 6,1,3,4,0
+native_main,20261126T110406_cfcbacb2a339,804,surviving_release,event_union,4,237 377 504 650,0 1 2 4,0 2 3 7,1 4,3 7,2,2,4,0
+native_main,20261126T110406_cfcbacb2a339,804,surviving_release,frozen_progress,4,237 377 504 650,0 1 2 4,0 1 3 4 5 6,2,3 5 6,1,3,4,0
+native_main,20261126T110406_cfcbacb2a339,804,all_surviving,event_union,8,108 237 377 465 504 617 650 787,0 1 2 4,0 2 3 4 6 7,1,3 6 7,1,3,4,0
+native_main,20261126T110406_cfcbacb2a339,804,all_surviving,frozen_progress,8,108 237 377 465 504 617 650 787,0 1 2 4,0 1 3 4 5 6,2,3 5 6,1,3,4,0
+native_main,20261126T110406_cfcbacb2a339,955,full_release,event_union,5,237 377 504 650 806,0 1 2 4 5,0 2 3 7,1 4 5,3 7,3,2,5,0
+native_main,20261126T110406_cfcbacb2a339,955,full_release,frozen_progress,5,237 377 504 650 806,0 1 2 4 5,0 3 5,1 2 4,3,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,955,surviving_release,event_union,5,237 377 504 650 806,0 1 2 4 5,0 2 3 7,1 4 5,3 7,3,2,5,0
+native_main,20261126T110406_cfcbacb2a339,955,surviving_release,frozen_progress,5,237 377 504 650 806,0 1 2 4 5,0 3 5,1 2 4,3,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,955,all_surviving,event_union,11,108 237 377 465 504 617 650 787 806 859 919,0 1 2 4 5,0 2 3 4 6 7,1 5,3 6 7,2,3,5,0
+native_main,20261126T110406_cfcbacb2a339,955,all_surviving,frozen_progress,11,108 237 377 465 504 617 650 787 806 859 919,0 1 2 4 5,4 5,0 1 2,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,1096,full_release,event_union,6,237 377 504 650 806 957,0 1 2 3 4 5,0 2 3 7,1 4 5,7,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,1096,full_release,frozen_progress,6,237 377 504 650 806 957,0 1 2 3 4 5,0 3,1 2 4 5,,4,0,4,0
+native_main,20261126T110406_cfcbacb2a339,1096,surviving_release,event_union,6,237 377 504 650 806 957,0 1 2 3 4 5,0 2 3 7,1 4 5,7,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,1096,surviving_release,frozen_progress,6,237 377 504 650 806 957,0 1 2 3 4 5,0 3,1 2 4 5,,4,0,4,0
+native_main,20261126T110406_cfcbacb2a339,1096,all_surviving,event_union,14,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058,0 1 2 3 4 5,0 2 3 4 6 7,1 5,6 7,2,2,4,0
+native_main,20261126T110406_cfcbacb2a339,1096,all_surviving,frozen_progress,14,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058,0 1 2 3 4 5,0 3,1 2 4 5,,4,0,4,0
+native_main,20261126T110406_cfcbacb2a339,1224,full_release,event_union,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 2 3 7,1 4 5,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,1224,full_release,frozen_progress,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 3 4 6 7,1 2 5,6,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,1224,surviving_release,event_union,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 2 3 7,1 4 5,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,1224,surviving_release,frozen_progress,7,237 377 504 650 806 957 1099,0 1 2 3 4 5 7,0 3 4 6 7,1 2 5,6,3,1,4,0
+native_main,20261126T110406_cfcbacb2a339,1224,all_surviving,event_union,15,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099,0 1 2 3 4 5 7,0 2 3 4 6 7,1 5,6,2,1,3,0
+native_main,20261126T110406_cfcbacb2a339,1224,all_surviving,frozen_progress,15,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099,0 1 2 3 4 5 7,0 3 4 5 6 7,1 2,6,2,1,3,0
+native_main,20261126T110406_cfcbacb2a339,1352,full_release,event_union,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 2 3 7 8,1 4 5,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,1352,full_release,frozen_progress,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 3 4 5 6,1 2 7 8,6,4,1,5,0
+native_main,20261126T110406_cfcbacb2a339,1352,surviving_release,event_union,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 2 3 7 8,1 4 5,,3,0,3,0
+native_main,20261126T110406_cfcbacb2a339,1352,surviving_release,frozen_progress,8,237 377 504 650 806 957 1099 1226,0 1 2 3 4 5 7 8,0 3 4 5 6,1 2 7 8,6,4,1,5,0
+native_main,20261126T110406_cfcbacb2a339,1352,all_surviving,event_union,16,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099 1226,0 1 2 3 4 5 7 8,0 2 3 4 6 7 8,1 5,6,2,1,3,0
+native_main,20261126T110406_cfcbacb2a339,1352,all_surviving,frozen_progress,16,108 237 377 465 504 617 650 787 806 859 919 957 1010 1058 1099 1226,0 1 2 3 4 5 7 8,0 3 4 5,1 2 7 8,,4,0,4,0
+native_main,20261126T110742_aa877918a2c1,303,full_release,event_union,1,171,2,2,,,0,0,0,1
+native_main,20261126T110742_aa877918a2c1,303,full_release,frozen_progress,1,171,2,1 2 4 5 7 8,,1 4 5 7 8,0,5,5,0
+native_main,20261126T110742_aa877918a2c1,303,surviving_release,event_union,1,171,2,2,,,0,0,0,1
+native_main,20261126T110742_aa877918a2c1,303,surviving_release,frozen_progress,1,171,2,1 2 4 5 7 8,,1 4 5 7 8,0,5,5,0
+native_main,20261126T110742_aa877918a2c1,303,all_surviving,event_union,4,72 171 224 284,2,2 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,303,all_surviving,frozen_progress,4,72 171 224 284,2,1 2 4 5 8,,1 4 5 8,0,4,4,0
+native_main,20261126T110742_aa877918a2c1,529,full_release,event_union,2,171 305,0 2,0 2,,,0,0,0,1
+native_main,20261126T110742_aa877918a2c1,529,full_release,frozen_progress,2,171 305,0 2,0 1 3 4 5,2,1 3 4 5,1,4,5,0
+native_main,20261126T110742_aa877918a2c1,529,surviving_release,event_union,2,171 305,0 2,0 2,,,0,0,0,1
+native_main,20261126T110742_aa877918a2c1,529,surviving_release,frozen_progress,2,171 305,0 2,0 1 3 4 5,2,1 3 4 5,1,4,5,0
+native_main,20261126T110742_aa877918a2c1,529,all_surviving,event_union,6,72 171 224 284 305 433,0 2,0 2 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,529,all_surviving,frozen_progress,6,72 171 224 284 305 433,0 2,0 1 2 3 4 5,,1 3 4 5,0,4,4,0
+native_main,20261126T110742_aa877918a2c1,669,full_release,event_union,3,171 305 531,0 1 2,0 2,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,669,full_release,frozen_progress,3,171 305 531,0 1 2,0 1 2 4,,4,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,669,surviving_release,event_union,3,171 305 531,0 1 2,0 2,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,669,surviving_release,frozen_progress,3,171 305 531,0 1 2,0 1 2 4,,4,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,669,all_surviving,event_union,8,72 171 224 284 305 433 531 644,0 1 2,0 1 2 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,669,all_surviving,frozen_progress,8,72 171 224 284 305 433 531 644,0 1 2,0 1 2 4,,4,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,796,full_release,event_union,4,171 305 531 671,0 1 2 5,0 2 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,796,full_release,frozen_progress,4,171 305 531 671,0 1 2 5,2 5,0 1,,2,0,2,0
+native_main,20261126T110742_aa877918a2c1,796,surviving_release,event_union,4,171 305 531 671,0 1 2 5,0 2 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,796,surviving_release,frozen_progress,4,171 305 531 671,0 1 2 5,2 5,0 1,,2,0,2,0
+native_main,20261126T110742_aa877918a2c1,796,all_surviving,event_union,10,72 171 224 284 305 433 531 644 671 772,0 1 2 5,0 1 2 5 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,796,all_surviving,frozen_progress,10,72 171 224 284 305 433 531 644 671 772,0 1 2 5,2 5,0 1,,2,0,2,0
+native_main,20261126T110742_aa877918a2c1,930,full_release,event_union,5,171 305 531 671 799,0 1 2 3 5,0 2 3 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,930,full_release,frozen_progress,5,171 305 531 671 799,0 1 2 3 5,0 1,2 3 5,,3,0,3,0
+native_main,20261126T110742_aa877918a2c1,930,surviving_release,event_union,5,171 305 531 671 799,0 1 2 3 5,0 2 3 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,930,surviving_release,frozen_progress,5,171 305 531 671 799,0 1 2 3 5,0 1,2 3 5,,3,0,3,0
+native_main,20261126T110742_aa877918a2c1,930,all_surviving,event_union,12,72 171 224 284 305 433 531 644 671 772 799 899,0 1 2 3 5,0 1 2 3 5 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,930,all_surviving,frozen_progress,12,72 171 224 284 305 433 531 644 671 772 799 899,0 1 2 3 5,0 1 2,3 5,,2,0,2,0
+native_main,20261126T110742_aa877918a2c1,1048,full_release,event_union,6,171 305 531 671 799 932,0 1 2 3 4 5,0 2 3 4 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1048,full_release,frozen_progress,6,171 305 531 671 799 932,0 1 2 3 4 5,3 4 5 6 7,0 1 2,6 7,3,2,5,0
+native_main,20261126T110742_aa877918a2c1,1048,surviving_release,event_union,6,171 305 531 671 799 932,0 1 2 3 4 5,0 2 3 4 5,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1048,surviving_release,frozen_progress,6,171 305 531 671 799 932,0 1 2 3 4 5,3 4 5 6 7,0 1 2,6 7,3,2,5,0
+native_main,20261126T110742_aa877918a2c1,1048,all_surviving,event_union,13,72 171 224 284 305 433 531 644 671 772 799 899 932,0 1 2 3 4 5,0 1 2 3 4 5 6,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,1048,all_surviving,frozen_progress,13,72 171 224 284 305 433 531 644 671 772 799 899 932,0 1 2 3 4 5,4 5 6 7,0 1 2 3,6 7,4,2,6,0
+native_main,20261126T110742_aa877918a2c1,1256,full_release,event_union,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,0 2 3 4 5 8,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1256,full_release,frozen_progress,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,4 5 8,0 1 2 3,,4,0,4,0
+native_main,20261126T110742_aa877918a2c1,1256,surviving_release,event_union,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,0 2 3 4 5 8,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1256,surviving_release,frozen_progress,7,171 305 531 671 799 932 1051,0 1 2 3 4 5 8,4 5 8,0 1 2 3,,4,0,4,0
+native_main,20261126T110742_aa877918a2c1,1256,all_surviving,event_union,15,72 171 224 284 305 433 531 644 671 772 799 899 932 1051 1235,0 1 2 3 4 5 8,0 1 2 3 4 5 6 8,,6,0,1,1,0
+native_main,20261126T110742_aa877918a2c1,1256,all_surviving,frozen_progress,15,72 171 224 284 305 433 531 644 671 772 799 899 932 1051 1235,0 1 2 3 4 5 8,4 5 8,0 1 2 3,,4,0,4,0
+native_main,20261126T110742_aa877918a2c1,1370,full_release,event_union,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 2 3 4 5 6 8,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1370,full_release,frozen_progress,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,3 4 5 6 7,0 1 2 8,7,4,1,5,0
+native_main,20261126T110742_aa877918a2c1,1370,surviving_release,event_union,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,0 2 3 4 5 6 8,1,,1,0,1,0
+native_main,20261126T110742_aa877918a2c1,1370,surviving_release,frozen_progress,8,171 305 531 671 799 932 1051 1258,0 1 2 3 4 5 6 8,3 4 5 6 7,0 1 2 8,7,4,1,5,0
+native_main,20261126T110742_aa877918a2c1,1370,all_surviving,event_union,16,171 224 284 305 433 531 644 671 772 799 899 932 1051 1235 1258 1359,0 1 2 3 4 5 6 8,0 1 2 3 4 5 6 8,,,0,0,0,1
+native_main,20261126T110742_aa877918a2c1,1370,all_surviving,frozen_progress,16,171 224 284 305 433 531 644 671 772 799 899 932 1051 1235 1258 1359,0 1 2 3 4 5 6 8,3 4 5 6 7,0 1 2 8,7,4,1,5,0
