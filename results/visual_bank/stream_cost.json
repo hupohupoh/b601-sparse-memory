@@ -1,0 +1,7 @@
+{
+  "rgb_read_write_median_ms": 44.878292828798294,
+  "rgb_read_write_p95_ms": 50.88690668344498,
+  "rgb_samples": 11,
+  "peak_allocated_increment": 147093504,
+  "verified_stream_queries": 320
+}

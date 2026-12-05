@@ -1,0 +1,21 @@
+{
+  "weight_l2_changes": {
+    "fusion.project.weight": 3.0290966033935547,
+    "fusion.position.0.weight": 0.08546533435583115,
+    "fusion.geom.weight": 0.3897709250450134,
+    "key.weight": 1.3308026790618896,
+    "query.weight": 1.6411494016647339,
+    "value.weight": 1.4933114051818848,
+    "progress.1.weight": 0.43955788016319275,
+    "recall.1.weight": 0.3114871680736542,
+    "location.1.weight": 0.09739043563604355
+  },
+  "frames": {
+    "train": 1250,
+    "validation": 288
+  },
+  "source_counts": {
+    "train": 9,
+    "validation": 2
+  }
+}
