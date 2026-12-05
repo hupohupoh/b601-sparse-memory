@@ -1,0 +1,18 @@
+{
+  "configuration": {
+    "arm": "main",
+    "sampling": "attention",
+    "budget": 32,
+    "offset": 0,
+    "rule": "At most one fewer exact set and at most five percentage points lower at each lag (pooled held-out queries)."
+  },
+  "event_predictions": 18,
+  "event_audit_rows": 18,
+  "event_correct": 17,
+  "event_fp": 1,
+  "event_fn": 1,
+  "progress_n": 16,
+  "progress_exact": 15,
+  "progress_fp": 1,
+  "progress_fn": 1
+}

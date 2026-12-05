@@ -1,0 +1,7 @@
+{
+  "arm": "main",
+  "sampling": "attention",
+  "budget": 32,
+  "offset": 0,
+  "rule": "At most one fewer exact set and at most five percentage points lower at each lag (pooled held-out queries)."
+}

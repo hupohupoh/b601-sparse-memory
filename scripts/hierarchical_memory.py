@@ -2,12 +2,12 @@
 import torch
 from torch import nn
 import torch.nn.functional as F
-from visual_bank import EventBank, CAPACITY, D
+from visual_bank import EventBank, CAPACITY, D, SLOTS
 
 
 class TypedBank(EventBank):
-    def __init__(self, device):
-        super().__init__(device)
+    def __init__(self, device, slots=SLOTS):
+        super().__init__(device, slots)
         self.trigger_bits = torch.zeros((CAPACITY+7)//8, device=device, dtype=torch.uint8)
 
     @torch.no_grad()

@@ -1,0 +1,21 @@
+{
+  "offset": 0,
+  "rule": "training-source macro exact progress, then macro recall, then earliest",
+  "candidates": [
+    {
+      "offset": 0,
+      "train_progress": 0.8888888888888888,
+      "train_recall": 0.9462387517615746
+    },
+    {
+      "offset": 15,
+      "train_progress": 0.05555555555555555,
+      "train_recall": 0.42133329650090173
+    },
+    {
+      "offset": 24,
+      "train_progress": 0.027777777777777776,
+      "train_recall": 0.19601255870381587
+    }
+  ]
+}

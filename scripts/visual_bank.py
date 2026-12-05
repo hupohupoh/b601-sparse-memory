@@ -25,9 +25,9 @@ class CrossLayerTokenFusion(nn.Module):
 
 
 class EventBank:
-    """Rows hold one event's 104 FP16 tokens. Position is encoded in the token. -1 means empty."""
-    def __init__(self, device):
-        self.values = torch.zeros(CAPACITY, SLOTS, D, device=device, dtype=torch.float16)
+    """Rows hold one event's FP16 tokens. Position is encoded in the token. -1 means empty."""
+    def __init__(self, device, slots=SLOTS):
+        self.values = torch.zeros(CAPACITY, slots, D, device=device, dtype=torch.float16)
         self.times = torch.full((CAPACITY,), -1, dtype=torch.int32, device=device)
         self.cursor = 0
 

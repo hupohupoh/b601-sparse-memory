@@ -99,7 +99,8 @@ def main(args):
                     armed = False
             last_src, last_t = src, start+f
         diag = [close, (close+opened)//2, opened]
-        keep = sorted(set(range(0,len(command),12)) | set(diag) | set(edges))
+        delayed = {min(edge + offset, len(command)-1) for edge in edges for offset in args.release_offsets}
+        keep = sorted(set(range(0,len(command),12)) | set(diag) | set(edges) | delayed)
         images = {}
         for cam, cap in videos.items():
             assert cap.set(1, round(meta.loc[ep, f"videos/observation.images.{cam}/from_timestamp"]*30))
@@ -123,7 +124,7 @@ def main(args):
             if ep == 44:
                 for i,j in enumerate(ix):
                     cv2.imwrite(str(args.out/f"example_{i}.jpg"), cv2.cvtColor(images["front"][j], cv2.COLOR_RGB2BGR))
-        np.savez(args.out/f"ep{ep:03}.npz", **arrays, frames=keep, edges=np.isin(keep,edges),
+        np.savez(args.out/f"ep{ep:03}.npz", **arrays, length=len(command), frames=keep, edges=np.isin(keep,edges),
                  src=src, start=start, label=m["task_id"]-1, split=m["split"], diag=diag)
         if ep%10 == 0:
             print(ep, flush=True)
@@ -132,6 +133,7 @@ def main(args):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--release-offsets", nargs="*", type=int, default=[])
     torch.set_num_threads(3)
     cv2.setNumThreads(1)
     with torch.inference_mode():
