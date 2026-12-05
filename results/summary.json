@@ -1,0 +1,34 @@
+{
+  "clock_phase_bal_acc": 0.7504198851395958,
+  "constant_xy_error_px": 174.12300255982777,
+  "train_frames": 1328,
+  "validation_frames": 300,
+  "train_episodes": 80,
+  "val_episodes": 18,
+  "train_geometry": 27,
+  "val_geometry": 54,
+  "routing": {
+    "cosine_threshold": 0.9999854564666748,
+    "distance_px": 8,
+    "validation_accuracy": 0.5555555555555556
+  },
+  "phase_train": [
+    329,
+    657,
+    342
+  ],
+  "phase_val": [
+    79,
+    147,
+    74
+  ],
+  "gpu": "NVIDIA A800",
+  "widths": [
+    64,
+    960
+  ],
+  "sources_val": [
+    "20261126T110406_cfcbacb2a339",
+    "20261126T110742_aa877918a2c1"
+  ]
+}
