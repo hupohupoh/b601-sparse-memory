@@ -1,0 +1,12 @@
+{
+  "main": {
+    "verified": 640,
+    "bytes": 426050,
+    "trigger_bytes": 2
+  },
+  "native_main": {
+    "verified": 640,
+    "bytes": 426050,
+    "trigger_bytes": 2
+  }
+}

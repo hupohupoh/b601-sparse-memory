@@ -1,5 +1,7 @@
 # B601 Sparse Memory
 
+[最新：两级视觉检索训练、分源指标与三例选点核查](results/stage2/实验报告.md) · [第一阶段诊断](results/stage1/诊断报告.md)
+
 本项目使用冻结的 B601 SmolVLA 和真实双相机示教，检验稀疏视觉 token 能保留多少长程操作信息。当前旁路以夹爪指令边沿或图像变化触发写入，每次保存 104 个 128 维视觉 token。已实现去黑边、连接器前原生 32×32 ViT 取特征、可训练跨层融合、定长事件库和带相对时间编码的 Cross-Attention。
 
 [视觉记忆实验报告、热力图与复现说明](results/visual_bank/实验报告.md) · [逐查询结果与已训练旁路权重](results/visual_bank/) · [流式接口](scripts/stream_visual.py)
